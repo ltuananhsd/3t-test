@@ -1,0 +1,25 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "vercel --prod --yes"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ltuananhsd/3t-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ltuananhsd/3t-test/issues"
+  },
+  "homepage": "https://github.com/ltuananhsd/3t-test#readme",
+  "devDependencies": {
+    "vercel": "^48.6.6"
+  }
+}
